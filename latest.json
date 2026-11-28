@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.0-r9",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r9-debug.apk",
-  "changelog": "• New native sign-in screen with a Create Account button.\n• Enhanced account session security and device backup protection."
+  "versionCode": 10,
+  "versionName": "1.0.0-r10",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r10-debug.apk",
+  "changelog": "• Simplified the sign-in screen to use Username only.\n• Improved closed beta access rechecking and instant tester list sync."
 }
