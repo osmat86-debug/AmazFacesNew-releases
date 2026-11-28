@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.0-r10",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r10-debug.apk",
-  "changelog": "• Simplified the sign-in screen to use Username only.\n• Improved closed beta access rechecking and instant tester list sync."
+  "versionCode": 11,
+  "versionName": "1.0.0-r11",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r11-debug.apk",
+  "changelog": "• New native Profile screen showing your avatar, stats, badges, account info, and watchfaces.\n• Two-way Favorites sync with amazfitwatchfaces.com.\n• Added Watch & Model selection directly inside Filters.\n• Persistent global Free filter with purple active highlight.\n• Cleaner, flatter modern Android bottom navigation bar."
 }
