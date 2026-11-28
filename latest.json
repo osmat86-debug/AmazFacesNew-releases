@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.0-r18",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r18-debug.apk",
-  "changelog": "• Fixed Favorites pagination so all saved watchfaces load across all pages instead of stopping at 15.\n• Eliminated screen flicker when opening and syncing Favorites.\n• Added the unified top bar across all screens except Profile and Settings.\n• Improved account session reliability across Favorites and Catalog."
+  "versionCode": 19,
+  "versionName": "5.0.0-r19",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r19-debug.apk",
+  "changelog": "• Unified the app version (5.0.0-r19) across Settings, updates, feedback reports, and server requests."
 }
