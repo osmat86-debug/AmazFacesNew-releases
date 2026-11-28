@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.0-r16",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r16-debug.apk",
-  "changelog": "• Rebuilt server-side Favorites sync using your active signed-in session so Favorites load and update reliably.\n• Fixed corner-radius artifacts on the green Paid watchface badge and improved stats readability in Light theme."
+  "versionCode": 17,
+  "versionName": "1.0.0-r17",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r17-debug.apk",
+  "changelog": "• Fixed Favorites session dropping after opening Profile or switching screens, with automatic session recovery.\n• Favorites now show only watchfaces for your currently selected watch category."
 }
