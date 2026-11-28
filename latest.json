@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.0-r14",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r14-debug.apk",
-  "changelog": "• Fixed Favorites sync and false-positive login errors when opening Favorites.\n• Faster update checks with zero CDN cache delay."
+  "versionCode": 15,
+  "versionName": "1.0.0-r15",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r15-debug.apk",
+  "changelog": "• Fixed phpBB account session handling so server-side Favorites sync and adding/removing favorites work reliably without session expired errors."
 }
