@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.0-r11",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r11-debug.apk",
-  "changelog": "• New native Profile screen showing your avatar, stats, badges, account info, and watchfaces.\n• Two-way Favorites sync with amazfitwatchfaces.com.\n• Added Watch & Model selection directly inside Filters.\n• Persistent global Free filter with purple active highlight.\n• Cleaner, flatter modern Android bottom navigation bar."
+  "versionCode": 12,
+  "versionName": "1.0.0-r12",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r12-debug.apk",
+  "changelog": "• Fixed two-way Favorites sync with amazfitwatchfaces.com.\n• Simplified Profile screen to avatar, nickname, My Watchfaces, Favorites, and Sign Out.\n• Model selection moved into Filters; Watch selection kept in Settings."
 }
