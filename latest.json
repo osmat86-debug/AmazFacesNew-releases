@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.0-r7",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r7-debug.apk",
-  "changelog": "• Renamed app to Amazfaces new with BETA badge on the logo.\n• Added sign-in screen and closed beta access check at launch.\n• Updated Privacy Policy with EU, US, and Brazil user rights and account deletion info."
+  "versionCode": 8,
+  "versionName": "1.0.0-r8",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r8-debug.apk",
+  "changelog": "• Improved app security and updated service credentials.\n• Stability and performance improvements."
 }
