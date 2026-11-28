@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.0-r13",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r13-debug.apk",
-  "changelog": "• Added Light theme with Dark (default), Light, and System theme switcher in Settings.\n• Rebuilt Favorites to sync directly with amazfitwatchfaces.com with verified server updates and clear error handling."
+  "versionCode": 14,
+  "versionName": "1.0.0-r14",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r14-debug.apk",
+  "changelog": "• Fixed Favorites sync and false-positive login errors when opening Favorites.\n• Faster update checks with zero CDN cache delay."
 }
