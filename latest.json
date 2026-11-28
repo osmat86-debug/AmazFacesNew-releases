@@ -1,0 +1,6 @@
+{
+  "versionCode": 6,
+  "versionName": "1.0.0-r6",
+  "apkUrl": "https://github.com/osmat86-debug/AmazFacesNew-releases/releases/download/v1.0.0-r6/AmazFacesNew-v1.0.0-r6-debug.apk",
+  "changelog": "• Aligned top buttons to the same height.\n• Fixed in-app update checking and direct downloads."
+}
