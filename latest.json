@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.0-r12",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r12-debug.apk",
-  "changelog": "• Fixed two-way Favorites sync with amazfitwatchfaces.com.\n• Simplified Profile screen to avatar, nickname, My Watchfaces, Favorites, and Sign Out.\n• Model selection moved into Filters; Watch selection kept in Settings."
+  "versionCode": 13,
+  "versionName": "1.0.0-r13",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v1.0.0-r13-debug.apk",
+  "changelog": "• Added Light theme with Dark (default), Light, and System theme switcher in Settings.\n• Rebuilt Favorites to sync directly with amazfitwatchfaces.com with verified server updates and clear error handling."
 }
