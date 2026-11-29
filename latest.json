@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "5.0.0-r23",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r23-debug.apk",
-  "changelog": "• Added support for per-model catalogSection overrides (model.catalogSection ?? series.catalogSection) in remote devices.json for models like Xiaomi Smart Band 7."
+  "versionCode": 24,
+  "versionName": "5.0.0-r24",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r24-debug.apk",
+  "changelog": "• Selecting a watch series in Settings now shows all models of that watch in the catalog by default (individual models remain selectable in Filter).\n• Fixed content jump while scrolling: the top bar stays static, while the floating filter bar and bottom navigation bar hide smoothly together during scrolling and reappear when scrolling stops."
 }
