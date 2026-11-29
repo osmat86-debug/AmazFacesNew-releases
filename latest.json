@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "5.0.0-r25",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r25-debug.apk",
-  "changelog": "• Added multi-tag selection in Filters across Fresh, Top, Search, and Favorites.\n• Added a live Debug Log Console in beta builds (replacing the bug report button for admin users 2 & 52) and automatic short sanitized log file attachments to beta bug reports.\n• Redesigned the Fresh/Updated toggle button to match the website (\"Switch to updated\" / \"Switch to new\").\n• Removed the redundant Search header/back button and fixed floating search/filter panels overlapping watch face cards after scrolling stops."
+  "versionCode": 26,
+  "versionName": "5.0.0-r26",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r26-debug.apk",
+  "changelog": "• You now stay signed in after restarting the app and after the website ends your session — no more silent drops to guest mode.\n• Adding and removing favorites keeps working after the session is restored automatically.\n• The app reuses one website session instead of opening many separate guest sessions.\n• Your password is never stored on the device; sign-in cookies are kept encrypted.\n• The beta Debug Log now records every request, including background ones (images, avatars, watch list, updates), with sign-in cookies hidden."
 }
