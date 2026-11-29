@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "5.0.0-r19",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r19-debug.apk",
-  "changelog": "• Unified the app version (5.0.0-r19) across Settings, updates, feedback reports, and server requests."
+  "versionCode": 20,
+  "versionName": "5.0.0-r20",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r20-debug.apk",
+  "changelog": "• Fixed overnight account session expiration so Favorites stay signed in automatically.\n• Added Fresh-style filters (Fresh/Update, Free toggle, and Filter popup) to the Favorites tab."
 }
