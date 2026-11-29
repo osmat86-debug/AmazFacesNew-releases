@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "5.0.0-r22",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r22-debug.apk",
-  "changelog": "• Connected the remote watch catalog (amazfitwatchfaces.com/app/devices.json) with beta/stable track filtering, offline caching, and automatic fallback.\n• Added support for watch preview dimensions (preserving natural aspect ratio when preview size is not specified) and separate watch face / app formats."
+  "versionCode": 23,
+  "versionName": "5.0.0-r23",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r23-debug.apk",
+  "changelog": "• Added support for per-model catalogSection overrides (model.catalogSection ?? series.catalogSection) in remote devices.json for models like Xiaomi Smart Band 7."
 }
