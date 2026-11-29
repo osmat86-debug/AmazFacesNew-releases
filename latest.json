@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "5.0.0-r21",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r21-debug.apk",
-  "changelog": "• Automatically discovers newly added watches and models from amazfitwatchfaces.com without requiring an app update, and renamed \"(All)\" series labels to \"Series\".\n• Added Fresh-style filters to Search and removed redundant tag chips.\n• Top bars and filter panels now smoothly hide while scrolling watch faces and reappear when scrolling stops.\n• Added Card Display setting (Large, Standard, Compact) in Settings across all watch face lists.\n• Favorites cards now display real model badges, stats, and author avatars just like Fresh."
+  "versionCode": 22,
+  "versionName": "5.0.0-r22",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r22-debug.apk",
+  "changelog": "• Connected the remote watch catalog (amazfitwatchfaces.com/app/devices.json) with beta/stable track filtering, offline caching, and automatic fallback.\n• Added support for watch preview dimensions (preserving natural aspect ratio when preview size is not specified) and separate watch face / app formats."
 }
