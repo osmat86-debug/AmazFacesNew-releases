@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "5.0.0-r24",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r24-debug.apk",
-  "changelog": "• Selecting a watch series in Settings now shows all models of that watch in the catalog by default (individual models remain selectable in Filter).\n• Fixed content jump while scrolling: the top bar stays static, while the floating filter bar and bottom navigation bar hide smoothly together during scrolling and reappear when scrolling stops."
+  "versionCode": 25,
+  "versionName": "5.0.0-r25",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r25-debug.apk",
+  "changelog": "• Added multi-tag selection in Filters across Fresh, Top, Search, and Favorites.\n• Added a live Debug Log Console in beta builds (replacing the bug report button for admin users 2 & 52) and automatic short sanitized log file attachments to beta bug reports.\n• Redesigned the Fresh/Updated toggle button to match the website (\"Switch to updated\" / \"Switch to new\").\n• Removed the redundant Search header/back button and fixed floating search/filter panels overlapping watch face cards after scrolling stops."
 }
