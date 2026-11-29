@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "5.0.0-r26",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r26-debug.apk",
-  "changelog": "• You now stay signed in after restarting the app and after the website ends your session — no more silent drops to guest mode.\n• Adding and removing favorites keeps working after the session is restored automatically.\n• The app reuses one website session instead of opening many separate guest sessions.\n• Your password is never stored on the device; sign-in cookies are kept encrypted.\n• The beta Debug Log now records every request, including background ones (images, avatars, watch list, updates), with sign-in cookies hidden."
+  "versionCode": 27,
+  "versionName": "5.0.0-r27",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r27-debug.apk",
+  "changelog": "• Upgraded sign-in session persistence: stale parallel responses can no longer overwrite a freshly restored session or Remember-me key.\n• All website requests (catalog, favorites, images, avatars, watch list) now wait for one clean session check at startup before running in parallel.\n• Signing out now properly ends the session on the website as well as clearing local cookies.\n• Fixed GitHub 403 rate-limit errors during beta access and update checks by loading directly from raw.githubusercontent.com.\n• Beta Debug Log now shows non-reversible cookie fingerprints, masks PHPSESSID, and no longer marks normal image scroll cancellations as errors."
 }
