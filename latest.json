@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "5.0.0-r28",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r28-debug.apk",
-  "changelog": "• Favorites now load much faster directly from the site API instead of loading full web pages in the background.\n• Favorite star states now load straight from the catalog and watch face details without extra background checks, and your recent changes won't flip back from cached feeds.\n• Watch face cards now use clean colored letter avatars for authors instead of loading extra web pages in the background.\n• Replaced the heart icon in watch face details with the matching gold star icon.\n• Unified the beta Debug Log Console into one clean technical layout.\n• Improved Watchface Studio with unified top bar, project Save/Load, and automatic state restore."
+  "versionCode": 29,
+  "versionName": "5.0.0-r29",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r29-debug.apk",
+  "changelog": "• Moved the Preview / Static switch from watch face details into Settings so it applies globally across the entire catalog and details.\n• Redesigned Settings into a much more compact layout while keeping the dark liquid-glass style.\n• Favorites now uses full server-side filtering (model, language, free/paid, and tags) with pagination across pages.\n• Added full admin privileges for user 52 alongside user 2."
 }
