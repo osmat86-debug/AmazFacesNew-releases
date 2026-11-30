@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "5.0.0-r27",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r27-debug.apk",
-  "changelog": "• Upgraded sign-in session persistence: stale parallel responses can no longer overwrite a freshly restored session or Remember-me key.\n• All website requests (catalog, favorites, images, avatars, watch list) now wait for one clean session check at startup before running in parallel.\n• Signing out now properly ends the session on the website as well as clearing local cookies.\n• Fixed GitHub 403 rate-limit errors during beta access and update checks by loading directly from raw.githubusercontent.com.\n• Beta Debug Log now shows non-reversible cookie fingerprints, masks PHPSESSID, and no longer marks normal image scroll cancellations as errors."
+  "versionCode": 28,
+  "versionName": "5.0.0-r28",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r28-debug.apk",
+  "changelog": "• Favorites now load much faster directly from the site API instead of loading full web pages in the background.\n• Favorite star states now load straight from the catalog and watch face details without extra background checks, and your recent changes won't flip back from cached feeds.\n• Watch face cards now use clean colored letter avatars for authors instead of loading extra web pages in the background.\n• Replaced the heart icon in watch face details with the matching gold star icon.\n• Unified the beta Debug Log Console into one clean technical layout.\n• Improved Watchface Studio with unified top bar, project Save/Load, and automatic state restore."
 }
