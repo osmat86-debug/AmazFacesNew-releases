@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "5.0.0-r29",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r29-debug.apk",
-  "changelog": "• Moved the Preview / Static switch from watch face details into Settings so it applies globally across the entire catalog and details.\n• Redesigned Settings into a much more compact layout while keeping the dark liquid-glass style.\n• Favorites now uses full server-side filtering (model, language, free/paid, and tags) with pagination across pages.\n• Added full admin privileges for user 52 alongside user 2."
+  "versionCode": 30,
+  "versionName": "5.0.0-r30",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r30-debug.apk",
+  "changelog": "• Added a live countdown timer below Zepp install QR codes showing time remaining until the next :00 or :30 server boundary (green > 10:00, yellow 10:00–05:01, red ≤ 05:00).\n• Expired QR codes now automatically hide and refresh with a fresh download key, including after returning from the background, with a Retry button if refresh fails."
 }
