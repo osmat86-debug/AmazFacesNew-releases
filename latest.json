@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "5.0.0-r32",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r32-debug.apk",
-  "changelog": "• Redesigned the top bar to show only the app logo, active category/device name, and avatar — tapping it smoothly unfolds the bar into a unified menu with Account, Settings, Builder, and Downloads.\n• Moved Downloads from the bottom navigation bar into the unfolded top bar menu (5 cleaner bottom tabs) and added a back button to the Downloads screen."
+  "versionCode": 33,
+  "versionName": "5.0.0-r33",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r33-debug.apk",
+  "changelog": "• Eliminated the brief sign-in form flash on cold start: the splash screen now waits for the actual saved session check/refresh before routing directly to the catalog or sign-in screen.\n• Added a Retry state on the splash screen if session restoration fails due to a temporary network error, keeping saved cookies intact instead of prompting a new login."
 }
