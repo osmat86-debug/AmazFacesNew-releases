@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "5.0.0-r33",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r33-debug.apk",
-  "changelog": "• Eliminated the brief sign-in form flash on cold start: the splash screen now waits for the actual saved session check/refresh before routing directly to the catalog or sign-in screen.\n• Added a Retry state on the splash screen if session restoration fails due to a temporary network error, keeping saved cookies intact instead of prompting a new login."
+  "versionCode": 34,
+  "versionName": "5.0.0-r34",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r34-debug.apk",
+  "changelog": "• Replaced the tall multi-file radio list on watch face details with a compact “Choose a version” dropdown menu.\n• Made the Install Watch Face sheet much more compact, removed “(zpkd1://)” from the Zepp OS QR button, and added an instant confirmation banner & toast after saving to Downloads/AmazFaces.\n• Added Zepp OS 2021 Direct BLE support (ECDH B-163 + 0xD0..0xD6 protocol) alongside legacy RTOS .bin BLE, tucked inside “More options” with a dedicated step-by-step readiness wizard & checklist."
 }
