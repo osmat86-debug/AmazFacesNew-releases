@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "5.0.0-r38",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r38-debug.apk",
-  "changelog": "• Watch face descriptions now keep bare URLs as plain text; only explicit HTML anchors (<a href=\"…\">) are tappable.\n• Watch face details “All watch faces by author →” now searches via /search/{section}/authorID/{author_id} using data.author_id (hidden when missing or invalid).\n• Profile “My Watchfaces” now opens in-app search via /search/{section}/authorID/{user_id} using the active catalog section and authenticated user ID (disabled if unavailable)."
+  "versionCode": 39,
+  "versionName": "5.0.0-r39",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r39-debug.apk",
+  "changelog": "• Search UI per mode: authorID search now hides the search input and mode buttons with zero blank space; tag search keeps an editable comma-separated tag field with removable tag chips (/search/{section}/tags/steps,pai,date).\n• Fixed pagination across all search modes (authorID, tags, text, author) using the ?page=2 query parameter instead of /p/2, preserving section, criteria, and sortby across pages.\n• Changing sort order or submitting a new search resets to page 1 and replaces old results."
 }
