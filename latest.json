@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "5.0.0-r34",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r34-debug.apk",
-  "changelog": "• Replaced the tall multi-file radio list on watch face details with a compact “Choose a version” dropdown menu.\n• Made the Install Watch Face sheet much more compact, removed “(zpkd1://)” from the Zepp OS QR button, and added an instant confirmation banner & toast after saving to Downloads/AmazFaces.\n• Added Zepp OS 2021 Direct BLE support (ECDH B-163 + 0xD0..0xD6 protocol) alongside legacy RTOS .bin BLE, tucked inside “More options” with a dedicated step-by-step readiness wizard & checklist."
+  "versionCode": 35,
+  "versionName": "5.0.0-r35",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r35-debug.apk",
+  "changelog": "• Fixed Zepp OS Direct BLE GATT discovery (0x0016/0x0017 under FEE0) so Zepp OS watches run the real ECDH-B163 + 0xD0..0xD6 upload instead of falling back to legacy RTOS at 15%.\n• Added Huami 2020 RTOS (.bin) auto-detection (0xD0..0xD6) alongside legacy 0x01..0x05 for Bip U/3, GTR/GTS 2, T-Rex Pro, and Mi Band 5–6.\n• Unified watch face details to a single Install button, removed unnecessary BLE Scan from the install sheet, and aligned recommended install methods per watch model."
 }
