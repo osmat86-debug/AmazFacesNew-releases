@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "5.0.0-r37",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r37-debug.apk",
-  "changelog": "• Added a native yellow-outlined “$ Donate” button directly below the watch face description when data.donate_url is present, opening in the default external browser with fragments (#…) intact.\n• Restored full rich HTML rendering for watch face descriptions (headings, colors, lists, quotes, pre/code, sub/sup, inline GIF smileys, responsive images, YouTube previews, and literal BBCode examples preserved).\n• Added an Android 16/17 troubleshooting tip in the Direct BLE wizard for cases where Zepp auto-restarts after Force Stop."
+  "versionCode": 38,
+  "versionName": "5.0.0-r38",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r38-debug.apk",
+  "changelog": "• Watch face descriptions now keep bare URLs as plain text; only explicit HTML anchors (<a href=\"…\">) are tappable.\n• Watch face details “All watch faces by author →” now searches via /search/{section}/authorID/{author_id} using data.author_id (hidden when missing or invalid).\n• Profile “My Watchfaces” now opens in-app search via /search/{section}/authorID/{user_id} using the active catalog section and authenticated user ID (disabled if unavailable)."
 }
