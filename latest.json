@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "5.0.0-r40",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r40-debug.apk",
-  "changelog": "• Built a native read-only Profile screen powered by GET /ucp/ JSON API (header with Gravatar & localized Member since, stats with real zeros, My watch faces & Favorites actions, SVG-enabled badges with tap tooltips, sanitized HTML About, Donate/Website/Social links, Retry on error, and account-switch stale-response protection).\n• Simplified search results sorting: replaced Switch to updated with a compact 5-option sort dropdown (Newest=id, Recently updated=updated, Most viewed=views, Most downloaded=downloads, Most favorited=favorites) in the same row as Free and Filter, preserved across search pagination."
+  "versionCode": 41,
+  "versionName": "5.0.0-r41",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r41-debug.apk",
+  "changelog": "• Profile polish: full-color SVG badge rendering (with CSS <style> rules) and large 96dp badge preview on tap; equal-height stat cards with Comments label; continuous full-height yellow stripe along HTML blockquotes.\n• Added read-only author profiles from watch face details (View author profile → loads GET /ucp/{author_id}) with View watch faces opening /search/{section}/authorID/{author_id} in the watch face’s catalog section."
 }
