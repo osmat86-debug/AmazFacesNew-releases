@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "5.0.0-r39",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r39-debug.apk",
-  "changelog": "• Search UI per mode: authorID search now hides the search input and mode buttons with zero blank space; tag search keeps an editable comma-separated tag field with removable tag chips (/search/{section}/tags/steps,pai,date).\n• Fixed pagination across all search modes (authorID, tags, text, author) using the ?page=2 query parameter instead of /p/2, preserving section, criteria, and sortby across pages.\n• Changing sort order or submitting a new search resets to page 1 and replaces old results."
+  "versionCode": 40,
+  "versionName": "5.0.0-r40",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r40-debug.apk",
+  "changelog": "• Built a native read-only Profile screen powered by GET /ucp/ JSON API (header with Gravatar & localized Member since, stats with real zeros, My watch faces & Favorites actions, SVG-enabled badges with tap tooltips, sanitized HTML About, Donate/Website/Social links, Retry on error, and account-switch stale-response protection).\n• Simplified search results sorting: replaced Switch to updated with a compact 5-option sort dropdown (Newest=id, Recently updated=updated, Most viewed=views, Most downloaded=downloads, Most favorited=favorites) in the same row as Free and Filter, preserved across search pagination."
 }
