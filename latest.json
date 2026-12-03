@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "5.0.0-r43",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r43-debug.apk",
-  "changelog": "• Changed Android package ID (applicationId) to com.amazfitwatchfaces.st (and synchronized API token vault AAD).\n• Includes open access without mandatory login, Google AdMob + UMP GDPR with data.showadv support, fixed 96dp SVG badge preview, and clean AW logo."
+  "versionCode": 44,
+  "versionName": "5.0.0-r44",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r44-debug.apk",
+  "changelog": "• Renamed app to AmazFaces (package com.amazfitwatchfaces.st) with open access for all users.\n• Made data.showadv the app-wide ad switch across all screens and formats (list ads, details banner, rewarded ads), with session/account isolation.\n• Fixed sign-in screen Back button touch handling/insets and native Android Autofill for amazfitwatchfaces.com."
 }
