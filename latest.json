@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "5.0.0-r42",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r42-debug.apk",
-  "changelog": "• Open access for everyone: removed mandatory sign-in and closed-beta gate; guests can browse and install watch faces freely, while Sign In remains optional for Profile and Favorites.\n• Integrated Google AdMob (Native ads in catalog/search feeds, Inline Adaptive Banner on details, Rewarded ad before install) + UMP GDPR consent, respecting top-level data.showadv in all watch face list responses.\n• Fixed enlarged 96dp SVG badge preview in the profile detail dialog (inlined embedded CSS classes, preserved viewBox aspect ratio, no thumbnail reuse).\n• Removed the BETA badge from the app launcher icons and top bar logo, and added user 48 to ADMIN_USER_IDS."
+  "versionCode": 43,
+  "versionName": "5.0.0-r43",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r43-debug.apk",
+  "changelog": "• Changed Android package ID (applicationId) to com.amazfitwatchfaces.st (and synchronized API token vault AAD).\n• Includes open access without mandatory login, Google AdMob + UMP GDPR with data.showadv support, fixed 96dp SVG badge preview, and clean AW logo."
 }
