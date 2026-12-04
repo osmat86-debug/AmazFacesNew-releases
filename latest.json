@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "5.0.0-r44",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFacesNew-v5.0.0-r44-debug.apk",
-  "changelog": "• Renamed app to AmazFaces (package com.amazfitwatchfaces.st) with open access for all users.\n• Made data.showadv the app-wide ad switch across all screens and formats (list ads, details banner, rewarded ads), with session/account isolation.\n• Fixed sign-in screen Back button touch handling/insets and native Android Autofill for amazfitwatchfaces.com."
+  "versionCode": 500,
+  "versionName": "5.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0-debug.apk",
+  "changelog": "• AmazFaces v5.0.0 (500): ready for Google Play release (com.amazfitwatchfaces.st).\n• Added Google Play Billing Ad-Free subscription (month) with RSA verification, Subscribe and Restore Subscription buttons.\n• Made data.showadv the app-wide ad switch across all screens and formats, combined with Play subscription status.\n• Fixed sign-in screen Back button and native Android Autofill for amazfitwatchfaces.com."
 }
