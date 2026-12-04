@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r46",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r46-debug.apk",
-  "changelog": "• Added full direct Bluetooth watchface installer for Xiaomi & Redmi wearables (BLE v1, BLE v2 005E/005F A5A5 + AES-CTR, Classic SPP v2 RFCOMM fallback, and Cleartext BLE).\n• Fixed BLE v1 0055 upload counter=0 encryption, 0052 ACK notify / 0051 ACK write routing, and early auth-confirm key activation.\n• Added WatchfaceList/Delete flow for existing IDs, resumePosition support, v3/.fprj validation, and 34-model Xiaomi/Redmi device registry."
+  "versionName": "5.0.0r47",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r47-debug.apk",
+  "changelog": "• Added 1-tap Xiaomi Cloud (Mi Fitness) login to automatically fetch watch MAC & 32-hex BLE Auth Key (with region selector EU/SG/US/CN/IN).\n• Redesigned Direct Install setup card into a compact, device-adaptive interactive checklist showing only the required fields for the selected watch (Mi Fitness vs Zepp OS QR vs Zepp BLE vs No-Key models)."
 }
