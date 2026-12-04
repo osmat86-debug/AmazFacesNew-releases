@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0-debug.apk",
-  "changelog": "• AmazFaces v5.0.0 (500): ready for Google Play release (com.amazfitwatchfaces.st).\n• Added Google Play Billing Ad-Free subscription (month) with RSA verification, Subscribe and Restore Subscription buttons.\n• Made data.showadv the app-wide ad switch across all screens and formats, combined with Play subscription status.\n• Fixed sign-in screen Back button and native Android Autofill for amazfitwatchfaces.com."
+  "versionName": "5.0.0r45",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r45-debug.apk",
+  "changelog": "• Added app-wide HTTP 418 maintenance mode overlay with localized Refresh check.\n• Added Ad-Free subscription popup dialog in top menu (with Subscribe & Restore), keeping subscription management in Settings.\n• Updated app icon to pure black background (#000000) with cleaner centered AW logo + Adaptive Icon.\n• Restored mandatory beta-tester login gate and in-app self-updater for debug APK (5.0.0r45)."
 }
