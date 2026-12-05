@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r52",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r52-debug.apk",
-  "changelog": "• New 3-step Direct BLE wizard inside the Watchface card with inline Zepp / Mi Fitness login, saved watches management, and stale-key recovery.\n• Direct BLE Install is now the primary recommended method everywhere except QR-enabled watches.\n• Streamlined install popup (unified Share/Open + Save row; SAF Replace File shown only on Android <= 10).\n• Settings: watch series changes only on Apply; compact Saved Watch Keys spoiler with delete support and AES-256-GCM encryption.\n• App-wide optimization: -83% Montserrat font size, shared OkHttp pool, WebView leak fix, and high Show-Rate AdMob loading."
+  "versionName": "5.0.0r53",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r53-debug.apk",
+  "changelog": "• Unified BLE Scan, Paste, and File buttons in the 3-step BLE wizard + explicit disclaimer & consent checkbox for Zepp / Mi Fitness key fetch.\n• Google Play compliance: explicit Rewarded Ad opt-in dialog, UMP GDPR Ad Privacy Settings in Settings, in-app Delete Account flow, updated Privacy Policy & Ad-Free subscription auto-renewal disclosure, and Support Author buttons redirected to amazfitwatchfaces.com pages.\n• Security hardening: removed legacy plaintext BLE auth key writes (Android Keystore AES-256-GCM only), moved Telegram feedback token into AES-256-GCM+PBKDF2 vault, isolated APK installer to debug-only, and scoped FileProvider paths."
 }
