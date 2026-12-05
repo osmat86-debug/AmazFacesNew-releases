@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r51",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r51-debug.apk",
-  "changelog": "• Fixed watchface install method routing so an already-open watchface card always uses its own watchface section/protocol even after switching devices in Settings.\n• Restricted Hello Haylou handoff strictly to Haylou section .tbwf/.bin files."
+  "versionName": "5.0.0r52",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r52-debug.apk",
+  "changelog": "• New 3-step Direct BLE wizard inside the Watchface card with inline Zepp / Mi Fitness login, saved watches management, and stale-key recovery.\n• Direct BLE Install is now the primary recommended method everywhere except QR-enabled watches.\n• Streamlined install popup (unified Share/Open + Save row; SAF Replace File shown only on Android <= 10).\n• Settings: watch series changes only on Apply; compact Saved Watch Keys spoiler with delete support and AES-256-GCM encryption.\n• App-wide optimization: -83% Montserrat font size, shared OkHttp pool, WebView leak fix, and high Show-Rate AdMob loading."
 }
