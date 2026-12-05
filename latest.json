@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r47",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r47-debug.apk",
-  "changelog": "• Added 1-tap Xiaomi Cloud (Mi Fitness) login to automatically fetch watch MAC & 32-hex BLE Auth Key (with region selector EU/SG/US/CN/IN).\n• Redesigned Direct Install setup card into a compact, device-adaptive interactive checklist showing only the required fields for the selected watch (Mi Fitness vs Zepp OS QR vs Zepp BLE vs No-Key models)."
+  "versionName": "5.0.0r48",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r48-debug.apk",
+  "changelog": "• Fixed collapsed Direct BLE Install card height in Settings so it stays compact with the platform badge.\n• Updated Direct BLE Install dialog for Mi Band 7+ / Redmi Watch / Xiaomi Watch to show Xiaomi MiWear (BLE / SPP) protocol, Mi Fitness force-stop instructions, and Mi Fitness App Info shortcut."
 }
