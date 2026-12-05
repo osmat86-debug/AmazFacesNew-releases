@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r50",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r50-debug.apk",
-  "changelog": "• Added Huawei / Honor LinkV2 direct BLE watchface installer (.hwt / .bin) with optional 17-digit Huawei Account ID & Huawei Health wizard instructions.\n• Added direct 1-tap Hello Haylou handoff (with Play Store fallback) for Haylou .tbwf / .bin watchfaces.\n• Cleaned up Direct BLE header in Settings (removed cyan badge box in favor of inline gold title)."
+  "versionName": "5.0.0r51",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r51-debug.apk",
+  "changelog": "• Fixed watchface install method routing so an already-open watchface card always uses its own watchface section/protocol even after switching devices in Settings.\n• Restricted Hello Haylou handoff strictly to Haylou section .tbwf/.bin files."
 }
