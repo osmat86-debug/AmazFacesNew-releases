@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r48",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r48-debug.apk",
-  "changelog": "• Fixed collapsed Direct BLE Install card height in Settings so it stays compact with the platform badge.\n• Updated Direct BLE Install dialog for Mi Band 7+ / Redmi Watch / Xiaomi Watch to show Xiaomi MiWear (BLE / SPP) protocol, Mi Fitness force-stop instructions, and Mi Fitness App Info shortcut."
+  "versionName": "5.0.0r49",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r49-debug.apk",
+  "changelog": "• Fixed Mi Band 4–11 & Redmi Watch screen dimensions (Smart Band 10/11 212×520, Mi Band 6 152×486 true 0.313 pill ratio, Redmi Watch 5/6 432×514) and pill bezel framing when preview dimensions are omitted.\n• Streamlined Settings Direct BLE card into a clean minimalist layout with zero text overlap/truncation and removed redundant QR guide."
 }
