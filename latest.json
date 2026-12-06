@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r53",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r53-debug.apk",
-  "changelog": "• Unified BLE Scan, Paste, and File buttons in the 3-step BLE wizard + explicit disclaimer & consent checkbox for Zepp / Mi Fitness key fetch.\n• Google Play compliance: explicit Rewarded Ad opt-in dialog, UMP GDPR Ad Privacy Settings in Settings, in-app Delete Account flow, updated Privacy Policy & Ad-Free subscription auto-renewal disclosure, and Support Author buttons redirected to amazfitwatchfaces.com pages.\n• Security hardening: removed legacy plaintext BLE auth key writes (Android Keystore AES-256-GCM only), moved Telegram feedback token into AES-256-GCM+PBKDF2 vault, isolated APK installer to debug-only, and scoped FileProvider paths."
+  "versionName": "5.0.0r54",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r54-debug.apk",
+  "changelog": "• Implemented full AmazFaces 2.0 Google Play Integrity Standard auth architecture (challenge -> requestHash -> Play Integrity Standard -> session/refresh rotation, atomic Keystore storage, durable crash-recovery marker, single-flight 401 recovery, strict origin guard, and 12 unit tests).\n• Ready for Play Internal Testing release AAB as soon as the new upload signing key arrives."
 }
