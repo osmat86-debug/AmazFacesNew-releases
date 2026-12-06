@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r57",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r57-debug.apk",
-  "changelog": "• Optimized favorites sync to a single guarded request (single-flight Mutex + 5-min TTL per user/device, page 1 only).\n• Removed duplicate favorites sync calls from Profile and BetaGate.\n• Fixed duplicate page-1 reload in Favorites tab when session avatar/username updates."
+  "versionName": "5.0.0r58",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r58-debug.apk",
+  "changelog": "• Completed full 16-language translations across all screens, BLE Install Wizard, Builder, Settings, Profile, Details, Ad-Free, and QR countdown.\n• Added startup AmazFaces 5.0 (Beta) welcome notice popup with confirmation checkbox and Start button (all 16 languages).\n• Enabled Bug Report button in the top menu for all users."
 }
