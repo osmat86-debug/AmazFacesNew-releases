@@ -1,6 +1,6 @@
 {
-  "versionCode": 502,
-  "versionName": "5.0.1r62",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.1r62-debug.apk",
-  "changelog": "• Added background c.hit.ua statistics counter driven by data.staturl on shared API client.\n• Updated native ad cadence to after first 6 then every 12 across all feeds (Catalog, Top, Search, Favorites) with 0ms delay.\n• Moved Details banner directly below Install button, enforced Rewarded ad gate with pre-ad subscription CTA popup, added Thank You + Active status in Ad-Free dialog, and gold Premium badge on subscriber avatars.\n• Enabled Debug Console for admins in release builds."
+  "versionCode": 503,
+  "versionName": "5.0.0r63",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r63-debug.apk",
+  "changelog": "• Added .debug package suffix (com.amazfitwatchfaces.st.debug, AmazFaces Debug) for side-by-side install with release.\n• Removed scroll and height caps from popups (Install sheet, 2x2 Filter, BLE Wizard, What's New, Welcome).\n• Cleaned up user-facing release What's New changelog."
 }
