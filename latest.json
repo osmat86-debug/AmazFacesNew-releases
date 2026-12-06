@@ -1,6 +1,6 @@
 {
-  "versionCode": 501,
-  "versionName": "5.0.0r61",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r61-debug.apk",
-  "changelog": "• Updated Watchface Studio builder from awf-watchface-builder (1610fae): added external watchface file (.zab/.zpk/.zip) to QR code generator with native AndroidBuilder.pickWatchfaceForQr() bridge.\n• Upgraded Play Billing Library to 8.0.0, bumped minSdk to 24, and marked Bluetooth/GPS hardware features optional."
+  "versionCode": 502,
+  "versionName": "5.0.1r62",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.1r62-debug.apk",
+  "changelog": "• Added background c.hit.ua statistics counter driven by data.staturl on shared API client.\n• Updated native ad cadence to after first 6 then every 12 across all feeds (Catalog, Top, Search, Favorites) with 0ms delay.\n• Moved Details banner directly below Install button, enforced Rewarded ad gate with pre-ad subscription CTA popup, added Thank You + Active status in Ad-Free dialog, and gold Premium badge on subscriber avatars.\n• Enabled Debug Console for admins in release builds."
 }
