@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r56",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r56-debug.apk",
-  "changelog": "• Eliminated gray cold-start flash with dark obsidian windowBackground & Android 12+ splash theme.\n• Switched Profile JSON and Delete Account to /ucp/{userId} (matching updated backend).\n• Routed all JSON API responses (including /ucp/{userId}) into the API tab in Debug Console."
+  "versionName": "5.0.0r57",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r57-debug.apk",
+  "changelog": "• Optimized favorites sync to a single guarded request (single-flight Mutex + 5-min TTL per user/device, page 1 only).\n• Removed duplicate favorites sync calls from Profile and BetaGate.\n• Fixed duplicate page-1 reload in Favorites tab when session avatar/username updates."
 }
