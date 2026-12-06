@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r54",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r54-debug.apk",
-  "changelog": "• Implemented full AmazFaces 2.0 Google Play Integrity Standard auth architecture (challenge -> requestHash -> Play Integrity Standard -> session/refresh rotation, atomic Keystore storage, durable crash-recovery marker, single-flight 401 recovery, strict origin guard, and 12 unit tests).\n• Ready for Play Internal Testing release AAB as soon as the new upload signing key arrives."
+  "versionName": "5.0.0r55",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r55-debug.apk",
+  "changelog": "• Bumped compileSdk & targetSdk to API 36 (Android 16).\n• Fixed Profile HTTP 302 with safe same-origin GET redirect handling in AuthInterceptor while keeping private /ucp/ profile endpoint.\n• Pointed Delete Account directly to private https://amazfitwatchfaces.com/ucp/ page.\n• Added global floating Debug Console button on all screens without TopBar and upgraded Debug Console into functional request-type tabs (API / IMG / FILES / AUTH / ERR / OTHER / ALL) with live counters."
 }
