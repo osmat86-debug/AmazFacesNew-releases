@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r59",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r59-debug.apk",
-  "changelog": "• Added mandatory GDPR, Cookies, Privacy Policy & Terms of Service consent with clickable in-app viewer to the startup popup (all 16 languages)."
+  "versionName": "5.0.0r60",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r60-debug.apk",
+  "changelog": "• Sanitized bug report error messages (never exposes bot name, admin username, or internal Telegram details).\n• Restricted Bug Report button to non-admin users only (admins see Debug Console in debug builds).\n• Made startup Beta/GDPR popup ultra-compact with no scrolling and fixed Privacy/Terms link wrapping with FlowRow."
 }
