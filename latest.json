@@ -1,6 +1,6 @@
 {
   "versionCode": 500,
-  "versionName": "5.0.0r58",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r58-debug.apk",
-  "changelog": "• Completed full 16-language translations across all screens, BLE Install Wizard, Builder, Settings, Profile, Details, Ad-Free, and QR countdown.\n• Added startup AmazFaces 5.0 (Beta) welcome notice popup with confirmation checkbox and Start button (all 16 languages).\n• Enabled Bug Report button in the top menu for all users."
+  "versionName": "5.0.0r59",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r59-debug.apk",
+  "changelog": "• Added mandatory GDPR, Cookies, Privacy Policy & Terms of Service consent with clickable in-app viewer to the startup popup (all 16 languages)."
 }
