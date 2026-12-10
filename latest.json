@@ -1,6 +1,6 @@
 {
-  "versionCode": 512,
-  "versionName": "5.0.0r72",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r72-debug.apk",
-  "changelog": "• Zepp QR installation for locally imported watch faces and Watchface Studio packages with live upload progress.\n• Persistent per-device QR slot that replaces the previous package on each upload.\n• Fixed Zepp TGA preview decoding and Watchface Studio mobile preview scaling."
+  "versionCode": 513,
+  "versionName": "5.0.0r73",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r73-debug.apk",
+  "changelog": "• Fixed local Zepp QR code display in Downloads so it no longer loops refreshing.\n• Fixed Watchface Studio .zpk packaging (wraps device.zip + app.json) and mobile Build button width.\n• Fixed swapped Red/Blue colors in Zepp OS SOMH TGA previews and Zepp OS 3+ ZIP detection.\n• Improved Play Integrity error messages with a Copy diagnostic information action."
 }
