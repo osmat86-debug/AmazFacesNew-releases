@@ -1,6 +1,6 @@
 {
-  "versionCode": 509,
-  "versionName": "5.0.0r69",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r69-debug.apk",
-  "changelog": "• Local watchface import from files (.bin, .zab, .zpk, .zip) with offline preview, multi-model detection, and 1-tap handoff to Watchface Studio.\n• Redesigned Watchface Studio in AmazFaces 5.0 style with NORMAL | AOD radio switch and Dark/Light theme sync.\n• Saving watchface files to phone storage is now available with an active subscription; installing stays available for everyone.\n• Profile group colors, corner badges, and refreshed pre-install subscription popup."
+  "versionCode": 510,
+  "versionName": "5.0.0r70",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r70-debug.apk",
+  "changelog": "• Fixed local preview and Watchface Studio editing for nested .zab/.zpk/device.zip packages.\n• Added full Zepp OS indexed & SOMH TGA image decoding plus minified Zepp OS 3+ widget parsing.\n• Local watchface import from files (.bin, .zab, .zpk, .zip) with offline preview and 1-tap handoff to Studio."
 }
