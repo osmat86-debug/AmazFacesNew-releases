@@ -1,6 +1,6 @@
 {
-  "versionCode": 510,
-  "versionName": "5.0.0r70",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r70-debug.apk",
-  "changelog": "• Fixed local preview and Watchface Studio editing for nested .zab/.zpk/device.zip packages.\n• Added full Zepp OS indexed & SOMH TGA image decoding plus minified Zepp OS 3+ widget parsing.\n• Local watchface import from files (.bin, .zab, .zpk, .zip) with offline preview and 1-tap handoff to Studio."
+  "versionCode": 511,
+  "versionName": "5.0.0r71",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r71-debug.apk",
+  "changelog": "• Global top bar stays consistent across all tabs and pages.\n• Builder / Catalog menu item swaps automatically with a watch icon for Catalog.\n• Clean Watchface Studio top toolbar: AOD On/Off toggle switch, Build, Clear, and Studio Settings.\n• Local watchface import with offline preview, indexed/SOMH TGA decoding, and 1-tap Builder handoff."
 }
