@@ -1,6 +1,6 @@
 {
-  "versionCode": 521,
-  "versionName": "5.0.0r81",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r81-debug.apk",
-  "changelog": "• Aligned compiled Watchface Studio .zpk package structure with production Zepp OS watchfaces (flat app.json, app.js runtime bootstrap, DeviceRuntimeCore.WatchFace wrapper, relative asset paths).\n• Added asset deduplication and native Zepp OS SOMH 32-bit TGA encoding for all Zepp OS models."
+  "versionCode": 522,
+  "versionName": "5.0.0r82",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r82-debug.apk",
+  "changelog": "• Fixed Watchface Studio AOD visibility and exact Hours/Minutes & AM/PM positioning across unpacking and rebuilding.\n• Replaced abbreviated 'Anim' labels with localized 'Animation' / 'Анімація'.\n• Added rollout-gated Android Hardware Key Attestation integration and live redacted Auth Method/Key tracker in Debug Console."
 }
