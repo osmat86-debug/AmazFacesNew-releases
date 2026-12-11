@@ -1,6 +1,6 @@
 {
-  "versionCode": 518,
-  "versionName": "5.0.0r78",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r78-debug.apk",
-  "changelog": "• Fixed Lite mode cards overflowing the right screen edge.\n• Fixed 60 Ticks, 12 Markers, Neon Ring (now hollow ring) + added Double Ring.\n• Added 6 distinct analog hand styles, 8 digital time styles, and 17 visible modular widget blocks (with arc/bar/gauge variants).\n• Added background photo zoom/scale (25%–250% + Fill/Fit) in both Lite and Pro modes.\n• Fixed GTR 4 SOMH TGA colors (RGBA indexed palettes + BGRA TrueColor) and prevented duplicate time layers on import."
+  "versionCode": 519,
+  "versionName": "5.0.0r79",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r79-debug.apk",
+  "changelog": "• Unpacked watchfaces now extract all PNG/TGA images into a dedicated resources/ folder served directly to Watchface Studio.\n• Improved asset matching (.png/.tga, case-insensitive) so unpacked digit sprites load reliably instead of falling back to system fonts.\n• Added Watchface Resources gallery in Pro Widgets and live PNG digit sprite previews in Properties."
 }
