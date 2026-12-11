@@ -1,6 +1,6 @@
 {
-  "versionCode": 517,
-  "versionName": "5.0.0r77",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r77-debug.apk",
-  "changelog": "• Added Lite & Pro modes to Watchface Studio with 10 ready backgrounds, 8 time styles, 4 dial frames, 12 modular widget blocks, and 8 one-tap color themes.\n• Fixed GTR 4 / Zepp OS 2.0+ SOMH TGA Red/Blue color swap on import and preview.\n• Added dynamic font-based TEXT widget recognition (time, seconds, steps, HR, battery, weather, date) on import."
+  "versionCode": 518,
+  "versionName": "5.0.0r78",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r78-debug.apk",
+  "changelog": "• Fixed Lite mode cards overflowing the right screen edge.\n• Fixed 60 Ticks, 12 Markers, Neon Ring (now hollow ring) + added Double Ring.\n• Added 6 distinct analog hand styles, 8 digital time styles, and 17 visible modular widget blocks (with arc/bar/gauge variants).\n• Added background photo zoom/scale (25%–250% + Fill/Fit) in both Lite and Pro modes.\n• Fixed GTR 4 SOMH TGA colors (RGBA indexed palettes + BGRA TrueColor) and prevented duplicate time layers on import."
 }
