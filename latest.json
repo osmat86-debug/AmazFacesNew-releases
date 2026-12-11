@@ -1,6 +1,6 @@
 {
-  "versionCode": 515,
-  "versionName": "5.0.0r75",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r75-debug.apk",
-  "changelog": "• Removed square frame around watchface preview in Downloads.\n• Improved watch model detection on import (including Bip Max & GTR 4) and fixed rectangular preview corner scaling.\n• Added JPEG/WebP upload support in Watchface Studio with automatic PNG conversion.\n• Automatically clear the previous Builder project when opening an imported file."
+  "versionCode": 516,
+  "versionName": "5.0.0r76",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r76-debug.apk",
+  "changelog": "• Fixed ONLY_AOD watchface layers appearing in Normal mode on import.\n• Fixed CENTER_H/RIGHT alignment offset for sensor numbers (TEXT_IMG) on import.\n• Added separate hour/minute font splitting in IMG_TIME and dynamic setProperty IMG support."
 }
