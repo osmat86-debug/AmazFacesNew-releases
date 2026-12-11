@@ -1,6 +1,6 @@
 {
-  "versionCode": 522,
-  "versionName": "5.0.0r82",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r82-debug.apk",
-  "changelog": "• Fixed Watchface Studio AOD visibility and exact Hours/Minutes & AM/PM positioning across unpacking and rebuilding.\n• Replaced abbreviated 'Anim' labels with localized 'Animation' / 'Анімація'.\n• Added rollout-gated Android Hardware Key Attestation integration and live redacted Auth Method/Key tracker in Debug Console."
+  "versionCode": 523,
+  "versionName": "5.0.0r83",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r83-debug.apk",
+  "changelog": "• Removed static API Bearer token completely: Debug now authenticates exclusively via Android Hardware Key Attestation while Release uses Google Play Integrity with Key Attestation fallback when GMS is absent.\n• Fixed beta.enc AAD decryption on Debug builds and added live active Auth Method/Key tracker in Debug Console."
 }
