@@ -1,6 +1,6 @@
 {
-  "versionCode": 516,
-  "versionName": "5.0.0r76",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r76-debug.apk",
-  "changelog": "• Fixed ONLY_AOD watchface layers appearing in Normal mode on import.\n• Fixed CENTER_H/RIGHT alignment offset for sensor numbers (TEXT_IMG) on import.\n• Added separate hour/minute font splitting in IMG_TIME and dynamic setProperty IMG support."
+  "versionCode": 517,
+  "versionName": "5.0.0r77",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r77-debug.apk",
+  "changelog": "• Added Lite & Pro modes to Watchface Studio with 10 ready backgrounds, 8 time styles, 4 dial frames, 12 modular widget blocks, and 8 one-tap color themes.\n• Fixed GTR 4 / Zepp OS 2.0+ SOMH TGA Red/Blue color swap on import and preview.\n• Added dynamic font-based TEXT widget recognition (time, seconds, steps, HR, battery, weather, date) on import."
 }
