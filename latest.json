@@ -1,6 +1,6 @@
 {
-  "versionCode": 519,
-  "versionName": "5.0.0r79",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r79-debug.apk",
-  "changelog": "• Unpacked watchfaces now extract all PNG/TGA images into a dedicated resources/ folder served directly to Watchface Studio.\n• Improved asset matching (.png/.tga, case-insensitive) so unpacked digit sprites load reliably instead of falling back to system fonts.\n• Added Watchface Resources gallery in Pro Widgets and live PNG digit sprite previews in Properties."
+  "versionCode": 520,
+  "versionName": "5.0.0r80",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r80-debug.apk",
+  "changelog": "• Fixed Watchface Studio build error when compiling watchfaces with unpacked local resources.\n• Renamed the QR installation guide button from \"More options\" to \"Instructions\" across all supported languages."
 }
