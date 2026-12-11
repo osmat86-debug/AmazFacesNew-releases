@@ -1,6 +1,6 @@
 {
-  "versionCode": 514,
-  "versionName": "5.0.0r74",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r74-debug.apk",
-  "changelog": "• Standardized Watchface Studio modals, icons, colors, and alerts to match the AmazFaces app design.\n• Added pre-install ad/subscription prompt for Downloads local import and Watchface Studio.\n• Fixed large watchface import handoff, minified JS digit/color parsing, and Zepp .zpk app-side.zip packaging."
+  "versionCode": 515,
+  "versionName": "5.0.0r75",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r75-debug.apk",
+  "changelog": "• Removed square frame around watchface preview in Downloads.\n• Improved watch model detection on import (including Bip Max & GTR 4) and fixed rectangular preview corner scaling.\n• Added JPEG/WebP upload support in Watchface Studio with automatic PNG conversion.\n• Automatically clear the previous Builder project when opening an imported file."
 }
