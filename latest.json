@@ -1,6 +1,6 @@
 {
-  "versionCode": 523,
-  "versionName": "5.0.0r83",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r83-debug.apk",
-  "changelog": "• Removed static API Bearer token completely: Debug now authenticates exclusively via Android Hardware Key Attestation while Release uses Google Play Integrity with Key Attestation fallback when GMS is absent.\n• Fixed beta.enc AAD decryption on Debug builds and added live active Auth Method/Key tracker in Debug Console."
+  "versionCode": 524,
+  "versionName": "5.0.0r84",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r84-debug.apk",
+  "changelog": "• Configured Debug build for server client app_code=json_debug, package_name=com.amazfitwatchfaces.st.debug, and User-Agent='AWapp 2.0 Debug (Android)' with Android Hardware Key Attestation."
 }
