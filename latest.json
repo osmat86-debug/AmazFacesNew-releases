@@ -1,6 +1,6 @@
 {
-  "versionCode": 528,
-  "versionName": "5.0.0r88",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r88-debug.apk",
-  "changelog": "• Clearer security verification error messages with specific device attestation reasons and visible diagnostic details ready for screenshots or one-tap copy."
+  "versionCode": 529,
+  "versionName": "5.0.0r89",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r89-debug.apk",
+  "changelog": "• Added one-tap Send Report button on security verification error screen: sends screenshot, device & attestation diagnostics, and short sanitized log directly to support."
 }
