@@ -1,6 +1,6 @@
 {
-  "versionCode": 526,
-  "versionName": "5.0.0r86",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r86-debug.apk",
-  "changelog": "• Watchface Studio Lite: 40 backgrounds (20 new artistic dials), 14 digital styles + independent analog hands, 7 battery styles & per-element color picker.\n• Improved Zepp OS watchface import: raised ZIP entry limits (5000), SashaCX75 TIME_POINTER_PRO / Text_Circle / Text_Rotate, FILL_RECT, TEXT_FONT, IMG_ANIM 16f sampling, alignment & hidden widgets fixes."
+  "versionCode": 527,
+  "versionName": "5.0.0r87",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r87-debug.apk",
+  "changelog": "• Compact Direct BLE Install wizard: fits cleanly without scrolling, pinned Install button at bottom, sleek 36dp Auth Key input & inline Zepp App Info button."
 }
