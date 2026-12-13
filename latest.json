@@ -1,6 +1,6 @@
 {
-  "versionCode": 530,
-  "versionName": "5.0.0r90",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r90-debug.apk",
-  "changelog": "• Improved security verification diagnostics: accurate status labels, clean handling of non-retryable verification errors without background retry loops, and privacy-sanitized diagnostic reports."
+  "versionCode": 531,
+  "versionName": "5.0.0r91",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r91-debug.apk",
+  "changelog": "• Hardened diagnostic reporting: full privacy-sanitized logs available across all builds even when authentication fails."
 }
