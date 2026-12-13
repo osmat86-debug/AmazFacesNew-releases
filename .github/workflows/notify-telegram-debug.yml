@@ -62,15 +62,15 @@ jobs:
           max_tg_bytes = 49 * 1024 * 1024
           has_local_apk = send_apk and apk_file and os.path.isfile(apk_file) and os.path.getsize(apk_file) <= max_tg_bytes
 
-          cmd = ["curl", "-fsS"]
+          cmd = ["curl", "-sS"]
           if has_local_apk:
               cmd += [
                   "-X", "POST",
                   f"https://api.telegram.org/bot{token}/sendDocument",
-                  "-F", f"chat_id={chat_id}",
+                  "--form-string", f"chat_id={chat_id}",
                   "-F", f"document=@{apk_file}",
-                  "-F", f"caption={caption}",
-                  "-F", "parse_mode=HTML",
+                  "--form-string", f"caption={caption}",
+                  "--form-string", "parse_mode=HTML",
               ]
           else:
               cmd += [
@@ -84,13 +84,13 @@ jobs:
 
           if thread_id:
               if has_local_apk:
-                  cmd += ["-F", f"message_thread_id={thread_id}"]
+                  cmd += ["--form-string", f"message_thread_id={thread_id}"]
               else:
                   cmd += ["-d", f"message_thread_id={thread_id}"]
 
           res = subprocess.run(cmd, capture_output=True, text=True)
-          if res.returncode != 0:
+          if res.returncode != 0 or '"ok":true' not in res.stdout.replace(" ", ""):
               print("Telegram API error:", res.stderr, res.stdout)
-              sys.exit(res.returncode)
+              sys.exit(res.returncode or 1)
           print("Sent Debug APK notification to Telegram successfully.")
           PY
