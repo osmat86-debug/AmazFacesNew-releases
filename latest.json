@@ -1,6 +1,6 @@
 {
-  "versionCode": 531,
-  "versionName": "5.0.0r91",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r91-debug.apk",
-  "changelog": "• Hardened diagnostic reporting: full privacy-sanitized logs available across all builds even when authentication fails."
+  "versionCode": 532,
+  "versionName": "5.0.0r92",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r92-debug.apk",
+  "changelog": "• Mandatory password update dialog (HTTP 302 -> forum profile).\n• Automatic Zepp/Mi Fitness/Huawei Health force-stop check in Direct BLE Install.\n• Full Xiaomi Mi Band 1–11 lineup & HMDIAL 4/5/6 import in Builder."
 }
