@@ -1,6 +1,6 @@
 {
-  "versionCode": 535,
-  "versionName": "5.0.0r95",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r95-debug.apk",
-  "changelog": "• Screen dimensions and shapes for all devices now come exclusively from devices.json (no hardcoded overrides).\n• Fixed Mi Band 4/5 rectangular preview clipping."
+  "versionCode": 536,
+  "versionName": "5.0.0r96",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r96-debug.apk",
+  "changelog": "• Builder now strictly matches app-supported devices (removed unlisted Pro/Active/1-3 models).\n• Added separated Builder export actions (Save AWF Project, Export Resources & Report, Compile, Download Original).\n• Added content-first container detection (Mi Band 7 ZIP-as-BIN, multi-variant ZIP, WFZ XML+assets, UIHH 0x01/0x02, wrapped T-Rex 1 HMDIAL) and offline thumbnails in Downloads.\n• Fixed offline fallback geometry for Bip Max, Active Max, and GTR 42mm/47mm."
 }
