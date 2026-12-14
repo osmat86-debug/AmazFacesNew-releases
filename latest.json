@@ -1,6 +1,6 @@
 {
-  "versionCode": 537,
-  "versionName": "5.0.0r97",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r97-debug.apk",
-  "changelog": "• Verified all 5 real control fixtures (Bip #13876, T-Rex 1 #20166 qzip, T-Rex Pro #12402 UIHH 0x02 + AOD, Stratos 3 #6312 WFZ, Mi Band 7 #870).\n• Fixed empty ZIP-wrapped BIN imports, QuickLZ L3 tail bytes, UIHH 0x02 QLZ@0x28 decompression, 10-byte protobuf varints, and tiny sprite preview filtering.\n• Added canonical signed builder.json (Ed25519 rev=2) with background anonymous refresh and pure-Kotlin verification.\n• Added Native Compose Builder module (5x5 grid, 1px nudge, opId temp isolation) behind staging feature flag."
+  "versionCode": 538,
+  "versionName": "5.0.0r98",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r98-debug.apk",
+  "changelog": "• Unblocked Direct Bluetooth Install button (Zepp stop & watch awake checks remain non-blocking visual helpers).\n• Added GATT_WRITE_REQUEST_BUSY retry backoff on Android 13–16 for both Huami Legacy (T-Rex 1 / Bip / GTR 1-2 / Band 4-6) and Zepp OS (GTR 3+)."
 }
