@@ -1,6 +1,6 @@
 {
-  "versionCode": 533,
-  "versionName": "5.0.0r93",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r93-debug.apk",
-  "changelog": "• Offline PNG preview thumbnails & model/size hints for .bin/.face files in Downloads and Local Import.\n• Fixed mobile Builder toolbar button layout (40x40 Import icon, unclipped Build file button)."
+  "versionCode": 534,
+  "versionName": "5.0.0r94",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r94-debug.apk",
+  "changelog": "• Trimmed Builder watch list to site-supported Xiaomi Mi Band models.\n• Replaced Watchface->QR button in Studio Settings with Import BIN / FACE.\n• Fixed BIN import preview modal overflow on narrow screens.\n• Honest Band 8/9/10/11 model labels in Builder and Downloads."
 }
