@@ -1,6 +1,6 @@
 {
-  "versionCode": 538,
-  "versionName": "5.0.0r98",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r98-debug.apk",
-  "changelog": "• Unblocked Direct Bluetooth Install button (Zepp stop & watch awake checks remain non-blocking visual helpers).\n• Added GATT_WRITE_REQUEST_BUSY retry backoff on Android 13–16 for both Huami Legacy (T-Rex 1 / Bip / GTR 1-2 / Band 4-6) and Zepp OS (GTR 3+)."
+  "versionCode": 540,
+  "versionName": "5.0.0r100",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r100-debug.apk",
+  "changelog": "• Fixed Zepp OS / Bip 6 BLE ECDH handshake (MIN_MTU=23 during auth, 0x0005/0x0009/0x0017 notifications, 0x0017 ACK, MTU upgrade post-auth).\n• Mandatory password update dialog now offers Change password or Sign out to guest mode.\n• Simplified auth error screen without raw diagnostic codes.\n• Added Interactive Live Watchface Player and upgraded Zepp OS TGA decoder."
 }
