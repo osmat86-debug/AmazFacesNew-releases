@@ -1,6 +1,6 @@
 {
-  "versionCode": 540,
-  "versionName": "5.0.0r100",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r100-debug.apk",
-  "changelog": "• Fixed Zepp OS / Bip 6 BLE ECDH handshake (MIN_MTU=23 during auth, 0x0005/0x0009/0x0017 notifications, 0x0017 ACK, MTU upgrade post-auth).\n• Mandatory password update dialog now offers Change password or Sign out to guest mode.\n• Simplified auth error screen without raw diagnostic codes.\n• Added Interactive Live Watchface Player and upgraded Zepp OS TGA decoder."
+  "versionCode": 541,
+  "versionName": "5.0.0r101",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r101-debug.apk",
+  "changelog": "• Fixed Zepp OS BLE infinite hang at 11% (moved timeout outside receiveChunked2021 loop, added CCCD busy-retry on Android 13–16).\n• Added step-by-step BLE auth progress (11%→14%) and rx/props diagnostics on timeout."
 }
