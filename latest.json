@@ -1,6 +1,6 @@
 {
-  "versionCode": 542,
-  "versionName": "5.0.0r102",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r102-debug.apk",
-  "changelog": "• Fixed Zepp OS / Bip 6 BLE mDeviceBusy write error on 0x0016 (removed blocking 0x0005/0x0009 CCCD writes, added auto writeType fallback & status diagnostics).\n• Mandatory password update dialog (Change password / Sign out to guest mode) and simplified auth error card."
+  "versionCode": 543,
+  "versionName": "5.0.0r103",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r103-debug.apk",
+  "changelog": "• Fixed Android <= 12 (EMUI/Huawei) mDeviceBusy write failure on WRITE_TYPE_NO_RESPONSE (awaits onCharacteristicWrite before next chunk).\n• Surfaces exact post-connect GATT disconnect status if watch drops BLE link."
 }
