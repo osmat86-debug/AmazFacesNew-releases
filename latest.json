@@ -1,6 +1,6 @@
 {
-  "versionCode": 543,
-  "versionName": "5.0.0r103",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r103-debug.apk",
-  "changelog": "• Fixed Android <= 12 (EMUI/Huawei) mDeviceBusy write failure on WRITE_TYPE_NO_RESPONSE (awaits onCharacteristicWrite before next chunk).\n• Surfaces exact post-connect GATT disconnect status if watch drops BLE link."
+  "versionCode": 544,
+  "versionName": "5.0.0r104",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r104-debug.apk",
+  "changelog": "• Added modern Zepp OS Bluetooth Classic (BTBR / RFCOMM) watchface installation transport (Amazfit Bip 6, Active 2, Balance / Balance 2, T-Rex 3).\n• Automatic transparent fallback to BLE GATT for older BLE-only Zepp OS watches (Band 7, GTR 3, GTS 4 Mini)."
 }
