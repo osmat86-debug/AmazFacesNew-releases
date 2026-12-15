@@ -1,6 +1,6 @@
 {
-  "versionCode": 541,
-  "versionName": "5.0.0r101",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r101-debug.apk",
-  "changelog": "• Fixed Zepp OS BLE infinite hang at 11% (moved timeout outside receiveChunked2021 loop, added CCCD busy-retry on Android 13–16).\n• Added step-by-step BLE auth progress (11%→14%) and rx/props diagnostics on timeout."
+  "versionCode": 542,
+  "versionName": "5.0.0r102",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r102-debug.apk",
+  "changelog": "• Fixed Zepp OS / Bip 6 BLE mDeviceBusy write error on 0x0016 (removed blocking 0x0005/0x0009 CCCD writes, added auto writeType fallback & status diagnostics).\n• Mandatory password update dialog (Change password / Sign out to guest mode) and simplified auth error card."
 }
