@@ -1,6 +1,6 @@
 {
-  "versionCode": 544,
-  "versionName": "5.0.0r104",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r104-debug.apk",
-  "changelog": "• Added modern Zepp OS Bluetooth Classic (BTBR / RFCOMM) watchface installation transport (Amazfit Bip 6, Active 2, Balance / Balance 2, T-Rex 3).\n• Automatic transparent fallback to BLE GATT for older BLE-only Zepp OS watches (Band 7, GTR 3, GTS 4 Mini)."
+  "versionCode": 545,
+  "versionName": "5.0.0r105",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r105-debug.apk",
+  "changelog": "• Rewrote Zepp OS ECDH-B163 GF(2^163) math using primitive 3x64-bit arithmetic + binary Euclid (<2 ms instead of 30–60s pause at 12%).\n• Removed per-packet 2 ms sleep in BT Classic (BTBR/RFCOMM) upload loop for much faster watchface transfer on Bip 6, Active 2, Balance, T-Rex 3."
 }
