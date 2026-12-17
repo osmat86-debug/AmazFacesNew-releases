@@ -1,6 +1,6 @@
 {
-  "versionCode": 545,
-  "versionName": "5.0.0r105",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r105-debug.apk",
-  "changelog": "• Rewrote Zepp OS ECDH-B163 GF(2^163) math using primitive 3x64-bit arithmetic + binary Euclid (<2 ms instead of 30–60s pause at 12%).\n• Removed per-packet 2 ms sleep in BT Classic (BTBR/RFCOMM) upload loop for much faster watchface transfer on Bip 6, Active 2, Balance, T-Rex 3."
+  "versionCode": 546,
+  "versionName": "5.0.0r106",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r106-debug.apk",
+  "changelog": "• Profile group icon update: Founder (group 5) now uses Material Rocket; Community Hero (group 14) uses Material Bolt.\n• Fixed false 'Timed out waiting for finalize ACK' error when watch already verified (0xD5) and applied watchface (0xD6).\n• Hardened BT Classic (BTBR) -> BLE GATT fallback for older/hybrid Zepp OS watches."
 }
