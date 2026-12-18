@@ -1,6 +1,6 @@
 {
-  "versionCode": 546,
-  "versionName": "5.0.0r106",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r106-debug.apk",
-  "changelog": "• Profile group icon update: Founder (group 5) now uses Material Rocket; Community Hero (group 14) uses Material Bolt.\n• Fixed false 'Timed out waiting for finalize ACK' error when watch already verified (0xD5) and applied watchface (0xD6).\n• Hardened BT Classic (BTBR) -> BLE GATT fallback for older/hybrid Zepp OS watches."
+  "versionCode": 547,
+  "versionName": "5.0.0r107",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r107-debug.apk",
+  "changelog": "• Unified QR + Direct BLE + Share/Save install dialog: compact purple QR button at top (switches in-place to QR view), embedded simplified Direct BLE wizard below, and Share/Save buttons underneath.\n• Simplified Direct BLE wizard (borderless steps, Zepp/Mi Fit login prompt, soft recommendation, collapsed instructions).\n• Card-scoped rewarded ad unlock: watchface install stays unlocked while card remains open.\n• Startup Bluetooth permission prompt with 'Don't show again' option.\n• Download rate-limit countdown popup & 30+ new Watchface Builder widgets."
 }
