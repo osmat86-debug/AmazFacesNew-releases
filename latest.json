@@ -1,6 +1,6 @@
 {
-  "versionCode": 554,
-  "versionName": "5.0.0r114",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r114-debug.apk",
-  "changelog": "• BLE Direct Install from Builder: fixed black screen on watch by automatically unwrapping inner device.zip from .zpk/.zab containers before direct Zepp OS Bluetooth upload."
+  "versionCode": 555,
+  "versionName": "5.0.0r115",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r115-debug.apk",
+  "changelog": "• Beta access: added beta tester 815498 and fixed live remote beta.enc sync after static API token removal."
 }
