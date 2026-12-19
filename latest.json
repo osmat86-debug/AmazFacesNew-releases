@@ -1,6 +1,6 @@
 {
-  "versionCode": 548,
-  "versionName": "5.0.0r108",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r108-debug.apk",
-  "changelog": "• Unified button design system across the entire app: consistent 12dp radius, centered text, 3-color palette (Gold primary, Purple secondary, borderless Dark-Gold tertiary replacing all bordered buttons).\n• Removed icon next to install popup title, removed 'Recommended' badge on QR install button, and removed green Confirm Install button.\n• Replaced all green & cyan buttons across the app with purple."
+  "versionCode": 549,
+  "versionName": "5.0.0r109",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r109-debug.apk",
+  "changelog": "• Resolve real Bluetooth watch name by MAC address from Android paired devices (no more raw '257' numeric codes).\n• Fixed opaque button colors identical across Dark & Light themes, unified 14dp description card radius, removed extra borders in QR dialog, matched QR instructions to install popup style.\n• Unified non-QR Bluetooth install dialog to the same single-window flow as QR+BLE.\n• Watchface Builder: merged Import/Edit in Settings, removed header Import button, added 12 adaptive templates with backgrounds & live visual previews, crisp widget icons, and automatic square/rect dial ticks."
 }
