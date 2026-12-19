@@ -1,6 +1,6 @@
 {
-  "versionCode": 549,
-  "versionName": "5.0.0r109",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r109-debug.apk",
-  "changelog": "• Resolve real Bluetooth watch name by MAC address from Android paired devices (no more raw '257' numeric codes).\n• Fixed opaque button colors identical across Dark & Light themes, unified 14dp description card radius, removed extra borders in QR dialog, matched QR instructions to install popup style.\n• Unified non-QR Bluetooth install dialog to the same single-window flow as QR+BLE.\n• Watchface Builder: merged Import/Edit in Settings, removed header Import button, added 12 adaptive templates with backgrounds & live visual previews, crisp widget icons, and automatic square/rect dial ticks."
+  "versionCode": 550,
+  "versionName": "5.0.0r110",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r110-debug.apk",
+  "changelog": "• Builder Pro Mode: show background variants at top instead of ready-made templates.\n• Fixed Weekday + Date exact single-row alignment across all templates and Lite blocks.\n• Added widget icon layout toggle (Above center / Inline row) in both Lite and Pro modes.\n• Cleaned up Builder Settings (removed parenthetical extensions, removed Download Original & Xiaomi Compatibility Matrix buttons).\n• Added Import Report modal listing unimported elements with one-tap Send Report to Telegram.\n• Synced device IDs with Watch Face Editor v18.2 (Active 2 Square, Cheetah 2 Ultra, Balance 3/Ultra, GTR 4) and added Amazfit T-Rex Dual Solar."
 }
