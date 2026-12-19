@@ -1,6 +1,6 @@
 {
-  "versionCode": 551,
-  "versionName": "5.0.0r111",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r111-debug.apk",
-  "changelog": "• Builder: native watchface preview icon resolution (265×306 for Bip 6 / 390×450, 314×314 for round, 293×348 for Bip Max) clipped to screen shape.\n• Builder: tightened Weekday + Date horizontal spacing and replaced unsupported analog IMG_POINTER gauge with native Battery metric so installed watchfaces match Builder 1:1.\n• Added Google Play RateAppDialog with 5-star gradient hero banner, smart auto-trigger, and Settings entry."
+  "versionCode": 552,
+  "versionName": "5.0.0r112",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r112-debug.apk",
+  "changelog": "• BLE Direct Install: fixed Huami RTOS authentication for Amazfit T-Rex (1st gen), GTS 1, GTR 1, Bip S, Mi Band 4/5/6, GTR 2, GTS 2, and T-Rex Pro (auto-negotiating cryptFlags=0x80, authFlags=0x08, and legacy 0x00).\n• Builder Compiler: fixed TIME_DIGITAL colon overlapping minutes on watch (proportional colonWidth + LEFT align) and fixed TEXT_IMG centering for Sunrise/Weather/Sensor widgets."
 }
