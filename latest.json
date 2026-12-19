@@ -1,6 +1,6 @@
 {
-  "versionCode": 553,
-  "versionName": "5.0.0r113",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r113-debug.apk",
-  "changelog": "• Builder: Direct Bluetooth Install right from Build modal (works offline too), removed legacy BIN devices (kept Mi Band 9/10/11 + Zepp OS).\n• Builder: background layer always stays at bottom; adaptive curved-edge progress bars for square/rect screens; global & per-icon color settings; unified Montserrat font for all non-time fields.\n• Builder: fixed Zepp OS 0..28 weather icon mapping (cloudy no longer shows rain), added 4 new presets (Tactical Ops, Info Dashboard, Fitness Pro, Executive Gold), synced all preset widgets with Lite Blocks.\n• Importer & Reports: added IMG_CLICK shortcut import, removed Telegram label, fixed SEND_FAILED report delivery.\n• Rate App Dialog: redesigned in AmazFaces dark-gold style with custom smartwatch 5-star hero artwork and translated to all 16 app languages (Russian removed)."
+  "versionCode": 554,
+  "versionName": "5.0.0r114",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r114-debug.apk",
+  "changelog": "• BLE Direct Install from Builder: fixed black screen on watch by automatically unwrapping inner device.zip from .zpk/.zab containers before direct Zepp OS Bluetooth upload."
 }
