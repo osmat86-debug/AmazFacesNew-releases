@@ -1,6 +1,6 @@
 {
-  "versionCode": 547,
-  "versionName": "5.0.0r107",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r107-debug.apk",
-  "changelog": "• Unified QR + Direct BLE + Share/Save install dialog: compact purple QR button at top (switches in-place to QR view), embedded simplified Direct BLE wizard below, and Share/Save buttons underneath.\n• Simplified Direct BLE wizard (borderless steps, Zepp/Mi Fit login prompt, soft recommendation, collapsed instructions).\n• Card-scoped rewarded ad unlock: watchface install stays unlocked while card remains open.\n• Startup Bluetooth permission prompt with 'Don't show again' option.\n• Download rate-limit countdown popup & 30+ new Watchface Builder widgets."
+  "versionCode": 548,
+  "versionName": "5.0.0r108",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r108-debug.apk",
+  "changelog": "• Unified button design system across the entire app: consistent 12dp radius, centered text, 3-color palette (Gold primary, Purple secondary, borderless Dark-Gold tertiary replacing all bordered buttons).\n• Removed icon next to install popup title, removed 'Recommended' badge on QR install button, and removed green Confirm Install button.\n• Replaced all green & cyan buttons across the app with purple."
 }
