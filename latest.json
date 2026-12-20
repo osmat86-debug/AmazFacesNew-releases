@@ -1,6 +1,6 @@
 {
-  "versionCode": 555,
-  "versionName": "5.0.0r115",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r115-debug.apk",
-  "changelog": "• Beta access: added beta tester 815498 and fixed live remote beta.enc sync after static API token removal."
+  "versionCode": 556,
+  "versionName": "5.0.0r116",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r116-debug.apk",
+  "changelog": "• Huami BLE (T-Rex / GTR / GTS / Bip S / Mi Band): fixed CRC code=2 by matching Gadgetbridge lossless write pacing, 0x00 sync checkpoints, UIHH header, and 19-byte 0xD2 metadata.\n• Watch-face language filter: synced full 63-language website list (cz, ben, no, multilingual).\n• Bug reports: enabled Telegram bot delivery and hid top-bar menu before capturing screenshot.\n• Favorites tab: added localized sign-in prompt with quick Login button when logged out."
 }
