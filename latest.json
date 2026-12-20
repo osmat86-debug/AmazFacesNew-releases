@@ -1,6 +1,6 @@
 {
-  "versionCode": 556,
-  "versionName": "5.0.0r116",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r116-debug.apk",
-  "changelog": "• Huami BLE (T-Rex / GTR / GTS / Bip S / Mi Band): fixed CRC code=2 by matching Gadgetbridge lossless write pacing, 0x00 sync checkpoints, UIHH header, and 19-byte 0xD2 metadata.\n• Watch-face language filter: synced full 63-language website list (cz, ben, no, multilingual).\n• Bug reports: enabled Telegram bot delivery and hid top-bar menu before capturing screenshot.\n• Favorites tab: added localized sign-in prompt with quick Login button when logged out."
+  "versionCode": 557,
+  "versionName": "5.0.0r117",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r117-debug.apk",
+  "changelog": "• Watchface Builder: 10 brand-new Amazfit flagship watchface designs (Balance Studio, T-Rex Expedition, Cheetah Runner, Active Sapphire, Bip Bold Stack, GTR Master Chrono, Zepp Cyber HUD, Alpine Summit, Bio Wellness, Modular Pro).\n• Watchface Builder: Clear project now removes all uploaded/imported resources; Lite mode now includes precision nudge bar + Fine-Tune popup; Watchface resources & Backgrounds open as popups in Pro mode; removed Base watchfaces from Pro; renamed Sensor → Steps."
 }
