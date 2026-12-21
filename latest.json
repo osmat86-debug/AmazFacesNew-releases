@@ -1,6 +1,6 @@
 {
-  "versionCode": 559,
-  "versionName": "5.0.0r119",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r119-debug.apk",
-  "changelog": "• Details screen: added localized Watch face languages chip section above Tags (maps backend language codes from data.lang).\n• Auth: automatic fallback to Android Hardware Key Attestation on 401 integrity_verification_failed, keeping normal refresh afterwards without re-running Play Integrity.\n• Direct BLE: enabled Zepp Auth Key login for Bip S/U/3 and restored BLE Scan picker for no-key watches (Bip 1/Cor)."
+  "versionCode": 560,
+  "versionName": "5.0.0r120",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r120-debug.apk",
+  "changelog": "• Builder: automatic watchface rescaling, asset resizing, and safe-area clamping when switching target watch model.\n• Details screen: polished WATCH FACE LANGUAGES section with uppercase heading and compact read-only Compatibility-style badges.\n• Auth: added Android Key Attestation fallback after two consecutive INTEGRITY_PREPARE INTERNAL_ERROR failures.\n• Debug BLE: added Debug-only BLE Scan & manual Auth Key input for Watch BLE Emulator testing."
 }
