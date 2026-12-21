@@ -1,6 +1,6 @@
 {
-  "versionCode": 557,
-  "versionName": "5.0.0r117",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r117-debug.apk",
-  "changelog": "• Watchface Builder: 10 brand-new Amazfit flagship watchface designs (Balance Studio, T-Rex Expedition, Cheetah Runner, Active Sapphire, Bip Bold Stack, GTR Master Chrono, Zepp Cyber HUD, Alpine Summit, Bio Wellness, Modular Pro).\n• Watchface Builder: Clear project now removes all uploaded/imported resources; Lite mode now includes precision nudge bar + Fine-Tune popup; Watchface resources & Backgrounds open as popups in Pro mode; removed Base watchfaces from Pro; renamed Sensor → Steps."
+  "versionCode": 558,
+  "versionName": "5.0.0r118",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r118-debug.apk",
+  "changelog": "• Direct BT install: locked install popup against accidental outside-tap/back dismiss during active upload; fixed first-time Zepp/Xiaomi key fetch in Local Watchface Preview; cleaner BTBR session close + one-time Zepp sign-in note; friendly watch name in progress bar.\n• Watchface Builder: 20 bespoke watchface designs (Casio, Garmin, Classic Analog, Youth) with custom procedural dials & category filters.\n• UI polish: localized Preview / Live Player chips and removed (EXPERIMENTAL) from Direct BLE Install."
 }
