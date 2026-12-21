@@ -1,6 +1,6 @@
 {
-  "versionCode": 558,
-  "versionName": "5.0.0r118",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r118-debug.apk",
-  "changelog": "• Direct BT install: locked install popup against accidental outside-tap/back dismiss during active upload; fixed first-time Zepp/Xiaomi key fetch in Local Watchface Preview; cleaner BTBR session close + one-time Zepp sign-in note; friendly watch name in progress bar.\n• Watchface Builder: 20 bespoke watchface designs (Casio, Garmin, Classic Analog, Youth) with custom procedural dials & category filters.\n• UI polish: localized Preview / Live Player chips and removed (EXPERIMENTAL) from Direct BLE Install."
+  "versionCode": 559,
+  "versionName": "5.0.0r119",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r119-debug.apk",
+  "changelog": "• Details screen: added localized Watch face languages chip section above Tags (maps backend language codes from data.lang).\n• Auth: automatic fallback to Android Hardware Key Attestation on 401 integrity_verification_failed, keeping normal refresh afterwards without re-running Play Integrity.\n• Direct BLE: enabled Zepp Auth Key login for Bip S/U/3 and restored BLE Scan picker for no-key watches (Bip 1/Cor)."
 }
