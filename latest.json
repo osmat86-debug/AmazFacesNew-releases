@@ -1,6 +1,6 @@
 {
-  "versionCode": 562,
-  "versionName": "5.0.0r122",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r122-debug.apk",
-  "changelog": "• Play Integrity optimization: skip warmUp prepareIntegrityToken() when a valid/refreshable session or cooldown exists; preserve cached StandardIntegrityTokenProvider on manual Retry; enforce jittered exponential cooldown on TOO_MANY_REQUESTS (-8) across both auto and manual retries; enhanced privacy-safe provider/cooldown diagnostic logging.\n• Direct BLE UI: removed temporary Debug BLE Scan & Key block."
+  "versionCode": 563,
+  "versionName": "5.0.0r123",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r123-debug.apk",
+  "changelog": "• Auth fallback: extend 2-consecutive INTEGRITY_PREPARE Key Attestation fallback to CANNOT_BIND_TO_SERVICE (-9) alongside INTERNAL_ERROR (-100).\n• Shared Retry cooldown & UI countdown: block rapid manual Retry during any active cooldown (including REFRESH connect_error and HTTP 503 Retry-After), disable Retry button during in-flight/cooldown with localized \"Retry in Xs\" countdown.\n• BLE (GTR/Huami): fix raw 10000ms GATT write/CCCD timeout with busy-retry, post-discovery settle delay, and actionable error messages.\n• Release UI: hide BETA badge and beta checkbox in Release builds."
 }
