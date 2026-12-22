@@ -1,6 +1,6 @@
 {
-  "versionCode": 564,
-  "versionName": "5.0.0r124",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r124-debug.apk",
-  "changelog": "• BLE: automatic silent local Zepp auth key discovery from readable external Zepp/freemyband files on supported devices (no manual import, Play-safe).\n• Auth fallback: CANNOT_BIND_TO_SERVICE (-9) + INTERNAL_ERROR (-100) 2-consecutive INTEGRITY_PREPARE fallback, shared Retry cooldown (including REFRESH connect_error & HTTP 503 Retry-After), and localized \"Retry in Xs\" button countdown.\n• BLE (GTR/Huami): fix raw 10000ms GATT timeout with busy-retry and actionable error messages.\n• Release UI: hide BETA badge and checkbox in Release builds."
+  "versionCode": 565,
+  "versionName": "5.0.0r125",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r125-debug.apk",
+  "changelog": "• Emulators: hide and block bug-report button/submissions on detected PC emulators and AVDs (zero impact on auth security).\n• Auth: log all Play Integrity warmUp/prepare terminal outcomes (OK/FAIL/TIMEOUT/CANCEL), include app_version in Android Key Attestation registration, add controlled fallback + actionable update UI for PLAY_STORE_VERSION_OUTDATED / PLAY_SERVICES_VERSION_OUTDATED, add 15-min KA fallback cooldown after permanent security rejection, and include non-identifying Diagnostic Session ID & Attempt ID."
 }
