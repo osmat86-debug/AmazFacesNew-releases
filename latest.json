@@ -1,6 +1,6 @@
 {
-  "versionCode": 560,
-  "versionName": "5.0.0r120",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r120-debug.apk",
-  "changelog": "• Builder: automatic watchface rescaling, asset resizing, and safe-area clamping when switching target watch model.\n• Details screen: polished WATCH FACE LANGUAGES section with uppercase heading and compact read-only Compatibility-style badges.\n• Auth: added Android Key Attestation fallback after two consecutive INTEGRITY_PREPARE INTERNAL_ERROR failures.\n• Debug BLE: added Debug-only BLE Scan & manual Auth Key input for Watch BLE Emulator testing."
+  "versionCode": 561,
+  "versionName": "5.0.0r121",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r121-debug.apk",
+  "changelog": "• Settings: added permanent Connect Watch card (Zepp / Mi Fitness auth + saved watches) and Device Language auto-detect option.\n• Direct BLE Install: simplified install popup when watch is already connected; shows error details + Connect Watch button on install failure.\n• Auto-detect: automatically finds connected/paired Bluetooth watches and offers them for 1-tap selection."
 }
