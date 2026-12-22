@@ -1,6 +1,6 @@
 {
-  "versionCode": 561,
-  "versionName": "5.0.0r121",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r121-debug.apk",
-  "changelog": "• Settings: added permanent Connect Watch card (Zepp / Mi Fitness auth + saved watches) and Device Language auto-detect option.\n• Direct BLE Install: simplified install popup when watch is already connected; shows error details + Connect Watch button on install failure.\n• Auto-detect: automatically finds connected/paired Bluetooth watches and offers them for 1-tap selection."
+  "versionCode": 562,
+  "versionName": "5.0.0r122",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r122-debug.apk",
+  "changelog": "• Play Integrity optimization: skip warmUp prepareIntegrityToken() when a valid/refreshable session or cooldown exists; preserve cached StandardIntegrityTokenProvider on manual Retry; enforce jittered exponential cooldown on TOO_MANY_REQUESTS (-8) across both auto and manual retries; enhanced privacy-safe provider/cooldown diagnostic logging.\n• Direct BLE UI: removed temporary Debug BLE Scan & Key block."
 }
