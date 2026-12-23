@@ -1,6 +1,6 @@
 {
-  "versionCode": 569,
-  "versionName": "5.0.0r129",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r129-debug.apk",
-  "changelog": "• Zepp OS BLE (Bip 6): send full 19-byte 0xD2 metadata packet first with automatic 14-byte fallback to resolve code=3 metadata rejection during Zero-Config BLE install."
+  "versionCode": 570,
+  "versionName": "5.0.0r130",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r130-debug.apk",
+  "changelog": "• BLE Install UI: removed border on install progress card, thickened progress bar to 10dp, and removed the end stop-indicator dot.\n• Zepp OS BLE: added autoConnect=true GATT retry, 150ms post-discovery settle delay, and 19-byte 0xD2 metadata first with 14-byte fallback."
 }
