@@ -1,6 +1,6 @@
 {
-  "versionCode": 565,
-  "versionName": "5.0.0r125",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r125-debug.apk",
-  "changelog": "• Emulators: hide and block bug-report button/submissions on detected PC emulators and AVDs (zero impact on auth security).\n• Auth: log all Play Integrity warmUp/prepare terminal outcomes (OK/FAIL/TIMEOUT/CANCEL), include app_version in Android Key Attestation registration, add controlled fallback + actionable update UI for PLAY_STORE_VERSION_OUTDATED / PLAY_SERVICES_VERSION_OUTDATED, add 15-min KA fallback cooldown after permanent security rejection, and include non-identifying Diagnostic Session ID & Attempt ID."
+  "versionCode": 566,
+  "versionName": "5.0.0r126",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r126-debug.apk",
+  "changelog": "• BLE Install: unified zero-key direct installation for Huami RTOS (T-Rex, GTR, GTS, Bip, Mi Band) and Zero-Config fast path for Zepp OS with automatic connected-watch selection, MTU-20 fallback, adaptive pacing, and seamless Zepp Auth Key fallback.\n• Maintenance Mode: dedicated HTTP 418 handling across all backend & auth requests with localized UI, Retry-After / 60s cooldown, session preservation, and auto-recovery."
 }
