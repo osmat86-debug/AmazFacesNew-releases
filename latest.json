@@ -1,6 +1,6 @@
 {
-  "versionCode": 566,
-  "versionName": "5.0.0r126",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r126-debug.apk",
-  "changelog": "• BLE Install: unified zero-key direct installation for Huami RTOS (T-Rex, GTR, GTS, Bip, Mi Band) and Zero-Config fast path for Zepp OS with automatic connected-watch selection, MTU-20 fallback, adaptive pacing, and seamless Zepp Auth Key fallback.\n• Maintenance Mode: dedicated HTTP 418 handling across all backend & auth requests with localized UI, Retry-After / 60s cooldown, session preservation, and auto-recovery."
+  "versionCode": 567,
+  "versionName": "5.0.0r127",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r127-debug.apk",
+  "changelog": "• T-Rex 1 / Huami BLE: 2-step GATT connect retry (autoConnect=false -> autoConnect=true fallback), CONNECTION_PRIORITY_HIGH, and real GATT status reporting.\n• UI: visible vertical scrollbar in the watch series/model selector dropdown on onboarding and settings.\n• Zepp Login: clear 401 guidance for Xiaomi/Google OAuth accounts and zero-key Huami RTOS support."
 }
