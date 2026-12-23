@@ -1,6 +1,6 @@
 {
-  "versionCode": 568,
-  "versionName": "5.0.0r128",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r128-debug.apk",
-  "changelog": "• Zepp OS BLE (Bip 6 / Balance / Active 2 / GTR 3): added autoConnect=true GATT retry fallback, 150ms post-discovery settle delay, and real GATT connect status + gattConnected diagnostics."
+  "versionCode": 569,
+  "versionName": "5.0.0r129",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r129-debug.apk",
+  "changelog": "• Zepp OS BLE (Bip 6): send full 19-byte 0xD2 metadata packet first with automatic 14-byte fallback to resolve code=3 metadata rejection during Zero-Config BLE install."
 }
