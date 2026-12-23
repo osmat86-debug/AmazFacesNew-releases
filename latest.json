@@ -1,6 +1,6 @@
 {
-  "versionCode": 567,
-  "versionName": "5.0.0r127",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r127-debug.apk",
-  "changelog": "• T-Rex 1 / Huami BLE: 2-step GATT connect retry (autoConnect=false -> autoConnect=true fallback), CONNECTION_PRIORITY_HIGH, and real GATT status reporting.\n• UI: visible vertical scrollbar in the watch series/model selector dropdown on onboarding and settings.\n• Zepp Login: clear 401 guidance for Xiaomi/Google OAuth accounts and zero-key Huami RTOS support."
+  "versionCode": 568,
+  "versionName": "5.0.0r128",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r128-debug.apk",
+  "changelog": "• Zepp OS BLE (Bip 6 / Balance / Active 2 / GTR 3): added autoConnect=true GATT retry fallback, 150ms post-discovery settle delay, and real GATT connect status + gattConnected diagnostics."
 }
