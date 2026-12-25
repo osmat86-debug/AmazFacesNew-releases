@@ -1,6 +1,6 @@
 {
-  "versionCode": 571,
-  "versionName": "5.0.0r131",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r131-debug.apk",
-  "changelog": "• Huami RTOS BLE: aligned with 449.aab (discoverServices before requestMtu, 20-byte classic chunks, Zero-Key direct upload first, T-Rex 1 burst pacing, fixed false auth-key banner).\n• BLE Wizard UI: hidden misleading Zepp login button on Zero-Key models, localized Step 2 watch selector & one-time note across all 16 languages.\n• Downloads: removed 10-file storage limit and replaced header with horizontal watch model filter chips.\n• Network Error Screen: dedicated full-screen connection error state (offline, backend unreachable, Cloudflare 521-524) with auto-reconnect.\n• Builder UX: single .awf.zip Save/Open Project, Apply button, Lite Time/Blocks/Custom HEX, Pro nudge & Simulator reset."
+  "versionCode": 572,
+  "versionName": "5.0.0r132",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r132-debug.apk",
+  "changelog": "• Huami 2020 BLE (T-Rex 1 / T-Rex Pro / Bip U / GTR 2 / GTS 2): strict opcode matching for 0xD2/0xD3/0xD5/0xD6 (fixes false code=86 finalize error from delayed 0xD4 progress packets, matching 449.aab).\n• Added 0xD0/0xD1 probe, timeout-safe 14B/19B 0xD2 negotiation with classic 0x01..0x04 fallback, and safe 20-byte packets for T-Rex models."
 }
