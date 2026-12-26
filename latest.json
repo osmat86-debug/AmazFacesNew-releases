@@ -1,6 +1,6 @@
 {
-  "versionCode": 573,
-  "versionName": "5.0.0r133",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r133-debug.apk",
-  "changelog": "• Added DEBUG-only AmazFaces Lab integration (Settings → AmazFaces Lab): BLE scan (ae4fa000) + local Wi-Fi QR pairing, in-memory 16-byte session key (ae4fa002), real Huami/ZeppOS BLE driver transfer, SHA-256 receipt check (ae4fa003), CRC fault simulation, and TXT/JSON diagnostic export.\n• Improved GMS authenticity detection (verified Google signing certificates, unofficial GMS skips Play Integrity, 900s KA security cooldown, 16-language Device verification failed UI).\n• Fixes for GTR 42mm (16% hang), local BIN BLE install, FileProvider share, and T-Rex 1 GATT status=128."
+  "versionCode": 574,
+  "versionName": "5.0.0r134",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r134-debug.apk",
+  "changelog": "• AmazFaces Lab (DEBUG): fixed BLE INFO (ae4fa001) parser to support both JSON and AF-LAB|model|firmware|protocol|deviceSource (preserving spaces like 'Bip S' and empty deviceSource), with explicit local confirmation on ae4fa002 for key-less sessions.\n• Amazfit Bip S (DEBUG A/B toggle): numeric firmware-based protocol selection (FW >= 2.1.1.50 or 4.x >= 4.1.5.55 -> Huami 2020 starting with D0_19, D0_14 fallback on metadata rejection, classic 01-04 for older/unknown FW; Bip S Lite and Release untouched).\n• Improved BLE diagnostics: GATT 22/128/133, CCCD timeout, and 0xD2 rejection are never classified as wrong Auth Key."
 }
