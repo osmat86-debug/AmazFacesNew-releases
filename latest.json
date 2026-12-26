@@ -1,6 +1,6 @@
 {
-  "versionCode": 572,
-  "versionName": "5.0.0r132",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r132-debug.apk",
-  "changelog": "• Huami 2020 BLE (T-Rex 1 / T-Rex Pro / Bip U / GTR 2 / GTS 2): strict opcode matching for 0xD2/0xD3/0xD5/0xD6 (fixes false code=86 finalize error from delayed 0xD4 progress packets, matching 449.aab).\n• Added 0xD0/0xD1 probe, timeout-safe 14B/19B 0xD2 negotiation with classic 0x01..0x04 fallback, and safe 20-byte packets for T-Rex models."
+  "versionCode": 573,
+  "versionName": "5.0.0r133",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r133-debug.apk",
+  "changelog": "• Added DEBUG-only AmazFaces Lab integration (Settings → AmazFaces Lab): BLE scan (ae4fa000) + local Wi-Fi QR pairing, in-memory 16-byte session key (ae4fa002), real Huami/ZeppOS BLE driver transfer, SHA-256 receipt check (ae4fa003), CRC fault simulation, and TXT/JSON diagnostic export.\n• Improved GMS authenticity detection (verified Google signing certificates, unofficial GMS skips Play Integrity, 900s KA security cooldown, 16-language Device verification failed UI).\n• Fixes for GTR 42mm (16% hang), local BIN BLE install, FileProvider share, and T-Rex 1 GATT status=128."
 }
