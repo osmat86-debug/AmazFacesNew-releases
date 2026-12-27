@@ -1,6 +1,6 @@
 {
-  "versionCode": 575,
-  "versionName": "5.0.0r135",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r135-debug.apk",
-  "changelog": "• Unified Huami 2020 (D0 + D2_19) priority table for Bip S, T-Rex 1, T-Rex Pro, GTR 1 (47mm/Lite), GTR 2 / 2e, GTR 2 New Version, and GTS 2 / 2e (GTS 2/2e disables Classic 0x01 fallback).\n• GTR 1 (42mm) 0.x branch (e.g. FW 0.1.2.10) routed directly to Huami NEW (0x01 10B -> 0x03 -> 20B -> 0x00 -> 0x04 -> ACK).\n• Huami 2020 MTU 247 + min(actualMtu - 3, 244, modelPacketLimit) with automatic clean-session 20B fallback on >20B transfer error and full speed/MTU/pre-OTA diagnostics.\n• DEBUG-only family profiles for GTS 2 Mini, Bip S Lite, GTS 1 (>= 0.1.1.16), Bip U, Bip 3, Mi Band 6 + key-less Lab SESSION_STATE (ae4fa007) handshake."
+  "versionCode": 576,
+  "versionName": "5.0.0r136",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r136-debug.apk",
+  "changelog": "• BLE fix for T-Rex 1 / 20B models (Xiaomi MIUI): skip requestMtu(247) when modelPacketLimit <= 20 to prevent Android BluetoothGatt.mDeviceBusy hangs.\n• Clean GATT reconnect (disconnect + close + fresh connectGatt) before 0x0009 AES Auth fallback so 'BLE stack busy on 00000009' can no longer occur after a failed Zero-Key attempt.\n• Include signed-in amazfitwatchfaces.com User UID in Auth Diagnostic and Telegram reports."
 }
