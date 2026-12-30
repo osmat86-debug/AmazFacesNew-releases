@@ -1,6 +1,6 @@
 {
-  "versionCode": 576,
-  "versionName": "5.0.0r136",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r136-debug.apk",
-  "changelog": "• BLE fix for T-Rex 1 / 20B models (Xiaomi MIUI): skip requestMtu(247) when modelPacketLimit <= 20 to prevent Android BluetoothGatt.mDeviceBusy hangs.\n• Clean GATT reconnect (disconnect + close + fresh connectGatt) before 0x0009 AES Auth fallback so 'BLE stack busy on 00000009' can no longer occur after a failed Zero-Key attempt.\n• Include signed-in amazfitwatchfaces.com User UID in Auth Diagnostic and Telegram reports."
+  "versionCode": 577,
+  "versionName": "5.0.0r137",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r137-debug.apk",
+  "changelog": "• Pre-install BLE watch model compatibility warning & red install button (16 languages).\n• Normalize multiline/tab/Unicode line-break search inputs before URL path encoding (fixes ModSecurity 921190).\n• Added Forgot password link on sign-in screen and removed remaining Beta labels.\n• Optimized Banner_Ad and Native_Ad fill/revenue.\n• Added subtle app version watermark on screen, BLE dialog, and captured screenshots."
 }
