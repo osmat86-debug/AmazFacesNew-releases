@@ -1,6 +1,6 @@
 {
-  "versionCode": 577,
-  "versionName": "5.0.0r137",
-  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r137-debug.apk",
-  "changelog": "• Pre-install BLE watch model compatibility warning & red install button (16 languages).\n• Normalize multiline/tab/Unicode line-break search inputs before URL path encoding (fixes ModSecurity 921190).\n• Added Forgot password link on sign-in screen and removed remaining Beta labels.\n• Optimized Banner_Ad and Native_Ad fill/revenue.\n• Added subtle app version watermark on screen, BLE dialog, and captured screenshots."
+  "versionCode": 578,
+  "versionName": "5.0.0r138",
+  "apkUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0r138-debug.apk",
+  "changelog": "• Auto-select compatible watch for active watchface section when user owns multiple watches (manual Change button preserved; red warning & button still shown if no watch matches).\n• Removed permanent screen version watermark; moved version label to the left of file format/size in install dialog.\n• Larger, higher-contrast version stamp on Debug feedback screenshots."
 }
