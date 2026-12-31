@@ -1,0 +1,6 @@
+{
+  "versionCode": 528,
+  "versionName": "5.0.0",
+  "aabUrl": "https://raw.githubusercontent.com/osmat86-debug/AmazFacesNew-releases/main/AmazFaces-v5.0.0-vc528-release.aab",
+  "changelog": "• Auto-select compatible watch for active watchface section when user owns multiple watches (manual Change button preserved; red warning & button still shown if no watch matches).\n• Removed permanent screen version watermark; moved version label to the left of file format/size in install dialog.\n• Enlarged version stamp on feedback screenshots."
+}
